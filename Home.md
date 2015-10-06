@@ -1,7 +1,7 @@
 l'interface de l'application Prototypeur
 ----------------------------------------
 
-
+![](http://www.certae.org/mainsite/lib/exe/fetch.php?t=1423097747&w=500&h=269&tok=11b9f6&media=proto:help:interface.png)
 **Figure : Organisation de l'interface web de l'application**
 
 L'interface du site web du Prototypeur est organisée en trois zones majeures (1, 2 et 3 ). 
